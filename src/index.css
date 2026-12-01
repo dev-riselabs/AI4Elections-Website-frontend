@@ -2,6 +2,8 @@
 /* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap'); */
 /* @import url('https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap'); */
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sanchez:ital@0;1&display=swap');
 
 @import "tailwindcss";
 
@@ -13,6 +15,8 @@
   /* --font-roboto: "Hind", sans-serif; */
   /* --font-roboto: "Inter", sans-serif; */
   --font-roboto: "Instrument Sans", sans-serif;
+  --font-jacques: "Jacques Francois", serif;
+  --font-sanchez: "Sanchez", serif;
 
   
   /* Brand / Accent */
@@ -34,6 +38,8 @@
   --color-heading-text : #1a1a1a;
   --color-small-text: #d9d9d9;
   --color-terms-text: #141414;
+  --color-black100 : #0D0D0D;
+  --color-black200 :#554B43;
 
   /* Backgrounds */
   --color-participant-bg: #f4f4f233;
@@ -78,6 +84,12 @@
 
   --text-body: 20px;
   --text-body-small: 16px;
+
+  --shadow-accent : -3px 5px 0 #ffff;
+  --shadow-white : 3px 5px 0  #f18338;
+  --shadow-black : 3px 5px 0  #000;
+  --shadow-img : -6px 7px 0  #f18338;
+  --shadow-img2 : 6px 7px 0  #f18338;
 }
 
 /* Sponsor Marquee Slider */
@@ -103,5 +115,28 @@
   }
 }
 
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
 
+.marquee-content {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 10s linear infinite;
+}
 
+.marquee-content span {
+  flex-shrink: 0;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(100vw);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}

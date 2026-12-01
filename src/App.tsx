@@ -6,6 +6,7 @@ const Homepage = lazy(() => import("./pages/Homepage"));
 const ApplicationPage = lazy(() => import("./pages/ApplicationPage"));
 const CommunityPage = lazy(() => import("./pages/CommunityPage"));
 const TermsCondition = lazy(() => import("./pages/TermsCondition"));
+const HomepageNew = lazy(() => import("./pages/HomepageNew"));
 
 export default function App() {
   return (
@@ -27,6 +28,7 @@ export default function App() {
           <Route path="/application" element={<ApplicationPage />} />
           <Route path="/community-page" element={<CommunityPage />} />
           <Route path="/terms-condition" element={<TermsCondition />} />
+          <Route path="/new" element={<HomepageNew />} />
         </Routes>
       </Suspense>
     </BrowserRouter>
