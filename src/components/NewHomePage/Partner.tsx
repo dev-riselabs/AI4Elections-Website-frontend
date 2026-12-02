@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Play, Pause, MoveLeft, MoveRight } from "lucide-react";
+// import { Play, Pause, MoveLeft, MoveRight } from "lucide-react";
+import { MoveLeft, MoveRight } from "lucide-react";
 
 interface Partner {
   id: number;
@@ -137,7 +138,6 @@ const partners: Partner[] = [
 const marqueeList = [...partners, ...partners, ...partners, ...partners];
 
 function Partner() {
-  const [isPlaying, setIsPlaying] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
   const [direction, setDirection] = useState<"normal" | "reverse">("normal");
 
@@ -218,7 +218,7 @@ function Partner() {
         <div
           className="flex items-center gap-6 sm:gap-8 w-max animate-sponsor-marquee py-2"
           style={{
-            animationPlayState: isPlaying && !isHovered ? "running" : "paused",
+            animationPlayState: isHovered ? "paused" : "running",
             animationDirection: direction,
           }}
         >
