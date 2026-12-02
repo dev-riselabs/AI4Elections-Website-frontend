@@ -21,7 +21,7 @@ function Hero() {
   };
 
   return (
-    <div className="min-h-220 sm:min-h-160 w-full relative flex flex-col justify-end">
+    <div className="min-h-210 sm:min-h-160 w-full relative flex flex-col justify-end">
 
       {/* Background Video */}
       <video
@@ -41,7 +41,7 @@ function Hero() {
 
       {/* Hero Content */}
       <div className="relative z-10 w-full">
-        <div className="flex flex-col gap-10 max-w-300 mx-auto px-4 md:px-10 pb-10 w-full">
+        <div className="flex flex-col gap-10 max-w-300 mx-auto px-4 md:px-10 pb-16 w-full">
 
           <div className="flex flex-col gap-2">
 

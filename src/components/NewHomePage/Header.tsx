@@ -1,7 +1,7 @@
 function Header() {
   return (
     <section className="flex flex-col">
-      <div className="flex flex-col sm:flex-row justify-between gap-4 px-4 sm:px-10 sm:items-center max-w-300 mx-auto w-full">
+      <div className="flex flex-row justify-between gap-4 px-4 py-6 sm:px-10 items-center max-w-300 mx-auto w-full">
         <img src="/risenetworks_logo.png" alt="" className="h-20 object-contain md:h-30"/>
         <img src="/ai6-logo.png" alt="" className="h-20 object-contain md:h-30"/>
 

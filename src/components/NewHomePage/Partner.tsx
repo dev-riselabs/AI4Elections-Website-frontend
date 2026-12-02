@@ -158,10 +158,10 @@ function Partner() {
         {/* Interactive Controls */}
         <div className="flex items-center gap-2">
           {/* Pause / Play Button */}
-          {/* <button
+          <button
             type="button"
             onClick={() => setIsPlaying((prev) => !prev)}
-            className="inline-flex items-center gap-1.5 text-xs text-gray-600 hover:text-gray-900 bg-gray-50 hover:bg-gray-100 border border-gray-200 px-3 py-1.5 rounded-full transition-all cursor-pointer shadow-xs active:scale-95"
+            className="hidden items-center gap-1.5 text-xs text-gray-600 hover:text-gray-900 bg-gray-50 hover:bg-gray-100 border border-gray-200 px-3 py-1.5 rounded-full transition-all cursor-pointer shadow-xs active:scale-95"
             title={isPlaying ? "Pause slider" : "Resume slider"}
             aria-label={isPlaying ? "Pause slider" : "Resume slider"}
           >
@@ -176,7 +176,7 @@ function Partner() {
                 <span className="text-accent-text font-medium">Play</span>
               </>
             )}
-          </button> */}
+          </button>
           {/* Reverse Direction Button */}
           <button
             type="button"
