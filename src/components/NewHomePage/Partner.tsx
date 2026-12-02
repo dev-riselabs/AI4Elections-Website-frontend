@@ -152,7 +152,7 @@ function Partner() {
       className="relative bg-partner py-4 md:py-8  border-b border-gray-100 overflow-hidden"
     >
       {/* Header Bar */}
-      <div className="max-w-7xl hidden mx-auto px-4 mb-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div className="max-w-7xl hidden mx-auto px-4 mb-6  flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5"></div>
 
         {/* Interactive Controls */}
