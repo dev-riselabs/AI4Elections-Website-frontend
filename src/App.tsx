@@ -24,11 +24,11 @@ export default function App() {
       >
         <PageTitle/>
         <Routes>
-          <Route path="/" element={<Homepage />} />
+          <Route path="/" element={<HomepageNew />} />
           <Route path="/application" element={<ApplicationPage />} />
           <Route path="/community-page" element={<CommunityPage />} />
           <Route path="/terms-condition" element={<TermsCondition />} />
-          <Route path="/new" element={<HomepageNew />} />
+          <Route path="/old" element={<Homepage />} />
         </Routes>
       </Suspense>
     </BrowserRouter>

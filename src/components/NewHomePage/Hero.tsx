@@ -1,55 +1,127 @@
+
 import { useRef } from "react";
 import { FaArrowRight } from "react-icons/fa";
-
+import { Link } from "react-router";
+import { motion } from "framer-motion";
+import { FaDownload } from "react-icons/fa6";
 
 function Hero() {
-     const videoRef = useRef<HTMLVideoElement>(null);
+  const videoRef = useRef<HTMLVideoElement>(null);
 
-    const togglePlayback = () => {
+  const togglePlayback = () => {
     const video = videoRef.current;
 
     if (!video) return;
 
     if (video.muted) {
       video.muted = false;
-      // void video.play().catch((error) => {
-      //   console.error("Could not play hero video:", error);
-      // });
     } else {
       video.muted = true;
     }
   };
+
   return (
-    <div className="min-h-160 w-full h-full relative">
-        <div className="absolute inset-0 bg-black/80"></div>
-        <video 
-        className="h-full w-full"
+    <div className="min-h-220 sm:min-h-160 w-full relative flex flex-col justify-end">
+
+      {/* Background Video */}
+      <video
+        className="absolute inset-0 h-full w-full object-cover"
         src="/Hackathon.mp4"
-        loop  
+        loop
         ref={videoRef}
         autoPlay
         muted
         playsInline
         aria-hidden="true"
-        onClick={togglePlayback} />
-        <div className="left-0 px-4 sm:px-10 pb-10 flex flex-col absolute bottom-0 gap-10">
-            <div className="flex flex-col gap-2">
-                <div className="text-base text-white font-jacques">
-                    <span className="text-accent-orange">Application Opens:</span> Thursday 22nd October 2026 · <span className="text-accent-text">Application Closes:</span> Thursday 12th November 2026 at 11:59pm WAT 
-                </div>
-                <div className="flex flex-col gap-4">
-                    <h1 className="text-white font-sanchez text-5xl">#AI4Elections Hackathon, Elections Development Hub & Community of Practice</h1>
-                    <p className="text-white font-jacques text-xl">The #AI4Elections Hackathon is a national, multidisciplinary, nonpartisan electoral innovation project created by Rise Networks to mobilise and connect Nigeria’s technology ecosystem, electoral experts, academic institutions, young innovators, researchers, developers and civil society to develop usable, practical, safe and responsible artificial intelligence and emerging technology tools, solutions, platforms and applications for electoral processes, integrity, transparency, inclusion and democratic participation in Nigeria.</p>
-                </div>
+        onClick={togglePlayback}
+      />
+
+      {/* Video Overlay */}
+      <div className="absolute inset-0 bg-black/80 z-0"></div>
+
+      {/* Hero Content */}
+      <div className="relative z-10 w-full">
+        <div className="flex flex-col gap-10 max-w-300 mx-auto px-4 md:px-10 pb-10 w-full">
+
+          <div className="flex flex-col gap-2">
+
+            <div className="text-xs md:text-base text-white font-jacques">
+              <span className="text-accent-orange">
+                Application Opens:
+              </span>{" "}
+              Thursday 22nd October 2026 ·{" "}
+              <span className="text-accent-text">
+                Application Closes:
+              </span>{" "}
+              Thursday 12th November 2026 at 11:59pm WAT
+            </div>
+
+            <div className="flex flex-col gap-4">
+
+              <h1 className="text-white font-sanchez text-3xl md:text-5xl">
+                #AI4Elections Hackathon, Elections Development Hub &
+                Community of Practice
+              </h1>
+
+              <p className="text-white font-jacques text-sm md:text-xl">
+                The #AI4Elections Hackathon is a national, multidisciplinary,
+                nonpartisan electoral innovation project created by Rise
+                Networks to mobilise and connect Nigeria’s technology
+                ecosystem, electoral experts, academic institutions, young
+                innovators, researchers, developers and civil society to
+                develop usable, practical, safe and responsible artificial
+                intelligence and emerging technology tools, solutions,
+                platforms and applications for electoral processes,
+                integrity, transparency, inclusion and democratic
+                participation in Nigeria.
+              </p>
 
             </div>
-            <div className="flex sm:items-center gap-4 flex-col sm:flex-row">
-                <button className="bg-accent-orange rounded-3xl px-6 py-4 text-white text-base font-jacques flex gap-3 items-center shadow-accent ">Download INEC ICT Director’s Statement <FaArrowRight className="w-5 h-5"/></button>
-                <button className="bg-white rounded-3xl px-6 py-4 text-accent-text text-base font-jacques flex gap-3 items-center shadow-white ">Join #AI4Elections Development Hub and Community of Practice <FaArrowRight className="w-5 h-5"/></button>
-            </div>
+          </div>
+
+          {/* Action Buttons */}
+          <div className="flex md:items-center gap-4 flex-col md:flex-row">
+
+            <a
+              href="/INEC_ICT_Director_Remarks_for_AI4Elections_World_Press_Conference_and_Ecosystem_Roundtable_in_Abuja_Nigeria_-_22102026.pdf"
+              download
+              className="bg-accent-orange rounded-xl sm:rounded-3xl px-3 sm:px-6 py-3 sm:py-4 justify-center text-white text-xs sm:text-base font-jacques flex gap-2 sm:gap-3 items-center shadow-accent hover:scale-102 hover:cursor-pointer transition-all"
+            >
+              Download INEC ICT Director’s Statement
+
+              <motion.span
+                animate={{ y: [0, 4, 0] }}
+                transition={{
+                  duration: 1.2,
+                  repeat: Infinity,
+                }}
+              >
+                <FaDownload />
+              </motion.span>
+            </a>
+
+            <Link
+              to="/community-page"
+              className="bg-white rounded-xl sm:rounded-3xl px-3 sm:px-6 py-3 sm:py-4 justify-center text-accent-text text-xs sm:text-base font-jacques flex gap-2 sm:gap-3 items-center shadow-white hover:bg-overview-bg transition-all hover:cursor-pointer hover:scale-102"
+            >
+              Join #AI4Elections Development Hub and Community of Practice
+
+              <motion.span
+                animate={{ x: [0, 4, 0] }}
+                transition={{
+                  duration: 1.2,
+                  repeat: Infinity,
+                }}
+              >
+                <FaArrowRight />
+              </motion.span>
+            </Link>
+
+          </div>
         </div>
+      </div>
     </div>
-  )
+  );
 }
 
-export default Hero
+export default Hero;
