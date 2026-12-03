@@ -45,12 +45,12 @@ function Hero() {
 
           <div className="flex flex-col gap-2">
 
-            <div className="text-xs md:text-base text-white font-jacques font-medium">
-              <span >
+            <div className="text-xs md:text-lg text-white font-jacques">
+              <span className="font-bold">
                 Application Opens:
               </span>{" "}
               Thursday 22nd October 2026 ·{" "}
-              <span >
+              <span className="font-bold">
                 Application Closes:
               </span>{" "}
               Thursday 12th November 2026 at 11:59pm WAT
