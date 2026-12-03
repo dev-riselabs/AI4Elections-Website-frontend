@@ -74,7 +74,7 @@ function Carousel({ images, left } : {images : string[], left? : boolean}) {
 
 export default function ImageCarousel() {
   return (
-    <section className="mx-auto grid w-full max-w-275 grid-cols-1  px-5 sm:grid-cols-2 sm:gap-6">
+    <section className="mx-auto grid w-full max-w-300 grid-cols-1  px-5 sm:grid-cols-2 sm:gap-6">
       <Carousel images={leftImages} left />
       <Carousel images={rightImages} />
     </section>

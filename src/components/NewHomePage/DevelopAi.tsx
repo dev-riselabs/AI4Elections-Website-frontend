@@ -23,7 +23,7 @@ function DevelopAi() {
         </div>
         
         
-        <div className="flex sm:justify-end"><img src="/slider/ISA04945_1.png" alt="" className="rounded-3xl max-h-120 w-full max-w-120 shadow-img" /></div>
+        <div className="flex sm:justify-end"><img src="/slider/ISA04945_1.png" alt="" className="rounded-3xl max-h-120 object-cover w-full max-w-120 shadow-img" /></div>
         </div>
     </section>
   )

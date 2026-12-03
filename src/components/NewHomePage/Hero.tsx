@@ -21,7 +21,7 @@ function Hero() {
   };
 
   return (
-    <div className="h-full w-full relative flex flex-col justify-end">
+    <div className="h-full w-full md:min-h-screen relative flex flex-col justify-end">
 
       {/* Background Video */}
       <video
@@ -37,7 +37,7 @@ function Hero() {
       />
 
       {/* Video Overlay */}
-      <div className="absolute inset-0 bg-black/80 z-0"></div>
+      <div className="absolute inset-0 bg-black/50 z-0"></div>
 
       {/* Hero Content */}
       <div className="relative z-10 w-full">
