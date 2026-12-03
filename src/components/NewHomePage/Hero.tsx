@@ -41,7 +41,7 @@ function Hero() {
 
       {/* Hero Content */}
       <div className="relative z-10 w-full h-full">
-        <div className="flex flex-col gap-10 max-w-300 mx-auto px-4 sm:px-10  pt-16 pb-16 w-full md:justify-center">
+        <div className="flex flex-col gap-10 max-w-300 mx-auto px-4 sm:px-10  pt-20 lg:pt-30 xl:pt-35 pb-16 w-full md:justify-center">
 
           <div className="flex flex-col gap-2">
 

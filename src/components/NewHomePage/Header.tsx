@@ -2,8 +2,8 @@ function Header() {
   return (
     <section className="flex flex-col">
       <div className="flex flex-row justify-between gap-4 px-4 py-6 md:py-1 sm:px-10 items-center max-w-300 mx-auto w-full">
-        <img src="/risenetworks_logo.png" alt="" className="h-20 object-contain md:h-30"/>
-        <img src="/ai6-logo.png" alt="" className="h-20 object-contain md:h-30"/>
+        <img src="/risenetworks_logo.png" alt="" className="h-20 object-contain md:h-25"/>
+        <img src="/ai6-logo.png" alt="" className="h-20 object-contain md:h-25"/>
 
       </div>
       <div className="marquee bg-accent-orange h-10 font-jacques text-white flex items-center">
