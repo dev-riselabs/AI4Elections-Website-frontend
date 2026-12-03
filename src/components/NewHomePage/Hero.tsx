@@ -21,7 +21,7 @@ function Hero() {
   };
 
   return (
-    <div className="h-full w-full md:min-h-screen relative flex flex-col justify-end">
+    <div className="h-full w-full md:min-h-screen relative flex flex-col justify-center">
 
       {/* Background Video */}
       <video
@@ -40,17 +40,17 @@ function Hero() {
       <div className="absolute inset-0 bg-black/50 z-0"></div>
 
       {/* Hero Content */}
-      <div className="relative z-10 w-full">
-        <div className="flex flex-col gap-10 max-w-300 mx-auto px-4 md:px-10 pt-20 pb-16 w-full">
+      <div className="relative z-10 w-full h-full">
+        <div className="flex flex-col gap-10 max-w-300 mx-auto px-4 sm:px-10  pt-16 pb-16 w-full md:justify-center">
 
           <div className="flex flex-col gap-2">
 
-            <div className="text-xs md:text-base text-white font-jacques">
-              <span className="text-accent-orange">
+            <div className="text-xs md:text-base text-white font-jacques font-medium">
+              <span >
                 Application Opens:
               </span>{" "}
               Thursday 22nd October 2026 ·{" "}
-              <span className="text-accent-text">
+              <span >
                 Application Closes:
               </span>{" "}
               Thursday 12th November 2026 at 11:59pm WAT
